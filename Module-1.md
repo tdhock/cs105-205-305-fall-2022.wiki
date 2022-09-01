@@ -1,6 +1,12 @@
 # FAQ for Module 1
 
-## 
+## Getting Started/ Module 1 Quiz Questions
+
+### I am having problems with calculating the necessary percentage to achieve a certain grade.
+The issue was probably related to rounding.
+Please double check your rounding, 0.136667 means 13.6667% which should be rounded to 13.7%. Please enter % signs as directed by the quiz.
+
+Another issue was when a pocket/phone calculator was used. Such calculators are error prone because it is not easy to double check the numbers you use as input. Instead I recommend using python as a calculator, so you can see the input on the command line and the corresponding output. For example `round(number=(0.6*50/100+0.1*13/50)/0.7*100, ndigits=1)`
 
 ## VirtualBox Questions
  
