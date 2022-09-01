@@ -9,6 +9,9 @@ Please double check your rounding, 0.136667 means 13.6667% which should be round
 Another issue was when a pocket/phone calculator was used. Such calculators are error prone because it is not easy to double check the numbers you use as input. Instead I recommend using python as a calculator, so you can see the input on the command line and the corresponding output. For example `round(number=(0.6*50/100+0.1*13/50)/0.7*100, ndigits=1)`
 
 ## VirtualBox Questions
+
+### Not enough disc space to install Ubuntu on virtual manager
+You will need to allocate a larger virtual memory. You will have to delete your existing VM, recreate it with a bigger size, and then repoint it to your ISO file.
  
 ### “Unsupported hardware architecture detected!” and you are using an M1 Mac
 You're correct that VirtualBox will not work on M1 Macs, this has been something the course has struggled with since the release of the M1 models. I think UTM should be a good option, and once you have the setup complete the assignments should be identical from there, we've just tried to get everyone on the same VM platform and OS version to ease our support. Unfortunately I don't know if any of our TA members have an M1 Mac to experiment on and provide support from, but UTM has a guide that has most of the same options as VirtualBox. [UTM Guide](https://mac.getutm.app/guide/)
