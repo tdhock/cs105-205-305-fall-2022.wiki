@@ -10,6 +10,9 @@ Another issue was when a pocket/phone calculator was used. Such calculators are 
 
 ## VirtualBox Questions
 
+### Not in a hypervisor partition (HVP = 0) (VERR_NEW_NOT_AVAILABLE) AMD-V is disabled in the BIOS (or by the host OS) (VERR_SVM_DISABLED)
+Check out this link for ensuring your BIOS are set correctly: [Setting BIOS in Microsoft](https://support.microsoft.com/en-us/windows/enable-virtualization-on-windows-11-pcs-c5578302-6e43-4b4b-a449-8ced115f58e1)
+
 ### Not enough disc space to install Ubuntu on virtual manager
 You will need to allocate a larger virtual memory. You will have to delete your existing VM, recreate it with a bigger size, and then repoint it to your ISO file.
  
