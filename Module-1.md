@@ -3,7 +3,7 @@
 ## General Assignment Questions
 
 ### How do I get my document into a PDF?
-NAU provides free access to Microsoft Word for students and you can export to PDF through Word. [Word To PDF](https://www.computerhope.com/issues/ch000925.htm)
+NAU provides free access to Microsoft Word for students and you can export to PDF through Word. [Word To PDF](https://www.computerhope.com/issues/ch000925.htm) [Download Office 365](https://nau.service-now.com/sp?id=kb_article&article=KB0014458)
 
 ## Getting Started/ Module 1 Quiz Questions
 
