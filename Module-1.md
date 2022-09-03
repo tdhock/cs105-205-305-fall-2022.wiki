@@ -28,9 +28,10 @@ You're correct that VirtualBox will not work on M1 Macs, this has been something
 Please try increasing the amount of processors you've allowed your VM to use. You can check this info by opening settings->system->processor
 
 ### If your problems with VirtualBox persist and you are on a Windows machine consider trying Windows Subsystem for Linux as an alternative
+
 [Windows 10 Guide](https://ubuntu.com/tutorials/install-ubuntu-on-wsl2-on-windows-10#1-overview)
+
+[Windows 11 Guide](https://ubuntu.com/tutorials/install-ubuntu-on-wsl2-on-windows-11-with-gui-support#1-overview)
 
 ### VirtualBox Alternative For Windows
 [VMWare Workstation](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html)
-
-[Windows 11 Guide](https://ubuntu.com/tutorials/install-ubuntu-on-wsl2-on-windows-11-with-gui-support#1-overview)
