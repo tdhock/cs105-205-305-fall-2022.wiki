@@ -39,3 +39,9 @@ Please try increasing the amount of processors you've allowed your VM to use. Yo
 A student suggested using this VM software instead. You'll have to find your own tutorials, but they suggested leaving the settings as default on install
 
 [VMWare Workstation](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html)
+
+### Other alternatives
+
+You could probably get the homework done using https://www.cygwin.com/ or https://www.msys2.org/ or https://www.mingw-w64.org/
+
+If none of those work you can use https://www.putty.org/ to login to linux.ac.nau.edu and run commands there, as explained in module 4 assignment.
