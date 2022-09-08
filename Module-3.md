@@ -1,0 +1,2 @@
+# FAQ for Module 3
+IMPORTANT: For all of the module assignments please remember Google is you friend! If you are encountering an issue with one of the tools, chances are someone else has too. We cannot provide documentation for every single error every student might run into and learning to troubleshoot issues as they come up is a very import skill to learn. The problem arises when you take code from Google and claim it as your own.
