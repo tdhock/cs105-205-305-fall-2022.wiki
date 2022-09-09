@@ -9,6 +9,3 @@ IMPORTANT: For all of the module assignments please remember Google is you frien
 3. Run command `explorer.exe .` on your Ubuntu terminal
 4. Drag and drop your `.tgz` file from where you downloaded to the file explorer tab that Ubuntu opened
 5. Run the `ls` command to confirm your file copied properly
-
-### How do I only select certain columns?
-You will need to utilize the `cut` command. The `cut` command takes 2 flags, `-f` and `-d`. The `-f` command is followed by a comma-separated list of column positions (ex. 1,2,3) as opposed to column names (ex. Name, Type_1). The `-d` command takes a single character to tell `cut` what separates each column from the next.
