@@ -42,6 +42,6 @@ A student suggested using this VM software instead. You'll have to find your own
 
 ### Other alternatives
 
-You could probably get the homework done using https://www.cygwin.com/ or https://www.msys2.org/ or https://www.mingw-w64.org/
+You could probably get the homework done using https://www.cygwin.com/ or https://www.msys2.org/ or https://www.mingw-w64.org/ or https://gitforwindows.org/
 
 If none of those work you can use https://www.putty.org/ to login to linux.ac.nau.edu and run commands there, as explained in module 4 assignment.
