@@ -1,2 +1,5 @@
 # FAQ for Module 3
 IMPORTANT: For all of the module assignments please remember Google is you friend! If you are encountering an issue with one of the tools, chances are someone else has too. We cannot provide documentation for every single error every student might run into and learning to troubleshoot issues as they come up is a very import skill to learn. The problem arises when you take code from Google and claim it as your own.
+
+### How do I only select certain columns?
+You will need to utilize the `cut` command. The `cut` command takes 2 flags, `-f` and `-d`. The `-f` command is followed by a comma-separated list of column positions (ex. 1,2,3) as opposed to column names (ex. Name, Type_1). The `-d` command takes a single character to tell `cut` what separates each column from the next.
