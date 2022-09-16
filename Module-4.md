@@ -1,5 +1,7 @@
 # NAU VPN on ubuntu
 
+Contrary to what NAU ITS says, it is not necessary to install Cisco AnyConnect software on ubuntu. Instead, follow the instructions below.
+
 ## Configure NAU VPN (only do once per computer)
 
 First, go to Settings -> Network -> VPN, then click the + sign to add a new VPN as shown in the screenshot below,
