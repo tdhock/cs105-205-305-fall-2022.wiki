@@ -7,7 +7,7 @@ Contrary to what NAU ITS says, it is not necessary to install Cisco AnyConnect s
 First, Open a terminal and run the following command to install the openconnect VPN client.
 
 ```
-sudo apt-get install network-manager-openconnect openconnect
+sudo apt-get install openconnect network-manager-openconnect network-manager-openconnect-gnome
 ```
 
 Then restart your Ubuntu VM.
