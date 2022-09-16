@@ -4,7 +4,7 @@ Contrary to what NAU ITS says, it is not necessary to install Cisco AnyConnect s
 
 ## Configure NAU VPN (only do once per computer)
 
-First, Open a terminal and run the following command to install the openconnect VPN client.
+First, Open a terminal in the virtual machine and run the following command to install the openconnect VPN client.
 
 ```
 sudo apt-get install openconnect network-manager-openconnect network-manager-openconnect-gnome
