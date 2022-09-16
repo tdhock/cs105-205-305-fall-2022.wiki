@@ -1,11 +1,28 @@
-# setup NAU VPN on ubuntu
+# NAU VPN on ubuntu
+
+## Configure NAU VPN (only do once per computer)
 
 First, go to Settings -> Network -> VPN, then click the + sign to add a new VPN as shown in the screenshot below,
 ![add-new-vpn](https://user-images.githubusercontent.com/932850/190747301-78aa62db-325d-453e-a0eb-c6831cf47884.png)
 
-Then click on Cisco AnyConnect and input the following information,
-![NAU-VPN-settings](https://user-images.githubusercontent.com/932850/190747486-8ec527da-a41f-4f2d-8906-622cdb7b4599.png)
+Then click on Cisco AnyConnect and input gateway=vpn.nau.edu, then click the green Add button in the upper right of the window, as shown in the screenshot below,
+![NAU-VPN-settings](https://user-images.githubusercontent.com/932850/190750596-860ec5bd-1419-4e55-9bda-38b995ce7bc2.png)
 
+## Connect to NAU VPN (do once per session/restart)
+
+There are two ways to bring up the VPN connection dialog where you need to input two passwords,
+
+* Settings -> Network -> VPN -> click NAU VPN OFF switch (to turn it on).
+* Upper right menu -> VPN Off -> Connect.
+
+![Screenshot_2022-09-16_14-14-30](https://user-images.githubusercontent.com/932850/190757035-0607e6f9-453c-40e9-909f-61e6689238a7.png)
+
+The VPN connection dialog should then pop up look like below
+![connection-dialog](https://user-images.githubusercontent.com/932850/190761208-17f29c3e-5260-4430-a3c8-b1209cc36934.png)
+
+* Username: your NAU username, like abc123.
+* First Password: your NAU password.
+* Second Password: passcode from NAU Duo phone app (or hardware dongle).
 
 # Fixing access denied
 
