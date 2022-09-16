@@ -3,7 +3,7 @@
 First, go to Settings -> Network -> VPN, then click the + sign to add a new VPN as shown in the screenshot below,
 ![add-new-vpn](https://user-images.githubusercontent.com/932850/190747301-78aa62db-325d-453e-a0eb-c6831cf47884.png)
 
-Then input the following information,
+Then click on Cisco AnyConnect and input the following information,
 ![NAU-VPN-settings](https://user-images.githubusercontent.com/932850/190747486-8ec527da-a41f-4f2d-8906-622cdb7b4599.png)
 
 
