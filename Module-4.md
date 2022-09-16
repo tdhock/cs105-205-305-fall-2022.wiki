@@ -4,11 +4,20 @@ Contrary to what NAU ITS says, it is not necessary to install Cisco AnyConnect s
 
 ## Configure NAU VPN (only do once per computer)
 
-First, go to Settings -> Network -> VPN, then click the + sign to add a new VPN as shown in the screenshot below,
+First, Open a terminal and run the following command to install the openconnect VPN client.
+
+```
+sudo apt-get install network-manager-openconnect openconnect
+```
+
+Then restart your Ubuntu VM.
+
+Then, go to Settings -> Network -> VPN, then click the + sign to add a new VPN as shown in the screenshot below,
 ![add-new-vpn](https://user-images.githubusercontent.com/932850/190747301-78aa62db-325d-453e-a0eb-c6831cf47884.png)
 
-Then click on Cisco AnyConnect and input gateway=vpn.nau.edu, then click the green Add button in the upper right of the window, as shown in the screenshot below,
+Then click on Cisco AnyConnect (or OpenConnect) and input gateway=vpn.nau.edu, then click the green Add button in the upper right of the window, as shown in the screenshot below,
 ![NAU-VPN-settings](https://user-images.githubusercontent.com/932850/190750596-860ec5bd-1419-4e55-9bda-38b995ce7bc2.png)
+
 
 ## Connect to NAU VPN (do once per session/restart)
 
