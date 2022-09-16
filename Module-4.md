@@ -18,6 +18,7 @@ There are two ways to bring up the VPN connection dialog where you need to input
 ![Screenshot_2022-09-16_14-14-30](https://user-images.githubusercontent.com/932850/190757035-0607e6f9-453c-40e9-909f-61e6689238a7.png)
 
 The VPN connection dialog should then pop up look like below
+
 ![connection-dialog](https://user-images.githubusercontent.com/932850/190761208-17f29c3e-5260-4430-a3c8-b1209cc36934.png)
 
 * Username: your NAU username, like abc123.
