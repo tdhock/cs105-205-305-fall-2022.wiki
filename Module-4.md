@@ -24,6 +24,14 @@ The VPN connection dialog should then pop up look like below
 * First Password: your NAU password.
 * Second Password: passcode from NAU Duo phone app (or hardware dongle).
 
+Then click login and you should be connected to the NAU VPN. You can check by doing the following.
+
+* In Settings -> Network -> VPN It should say ON.
+* In a terminal you should get a response from dantooine.ac.nau.edu if you run the command "ping linux.ac.nau.edu"
+* There should be a lock icon in the upper right of menu bar(see pointer in screenshot below), along with "Turn Off" next to NAU/VPN Settings in the upper right menu.
+
+![VPN-connected](https://user-images.githubusercontent.com/932850/190770887-e5d3bc64-af0e-41ae-a3de-ccf15b36143f.png)
+
 # Fixing access denied
 
 The easiest way to fix "access denied" is to login to one of the windows computers on campus, and then try to use ssh again.
