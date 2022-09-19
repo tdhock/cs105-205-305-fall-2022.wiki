@@ -52,6 +52,11 @@ The easiest way to fix "access denied" is to login to one of the windows compute
 
 if it says something like root@linux.ac.nau.edu: access denied, then that means it is trying to connect as the root (admin) user, so you need to specify that you want to connect using your NAU ID. try ssh abc123@linux.ac.nau.edu
 
+## If you can't come on campus to login to a windows machine
+
+If youcan't make it to campus, you can access a Windows system remotely at https://apps.nau.edu/.  
+Just start up one of the "Full Desktop" environments at the bottom of that page.
+
 ## Steps remote student Jeremy Yamada took to access the server
 
 Try following these instructions if you are fully remote, or can't login to a windows computer on campus for some other reason.
