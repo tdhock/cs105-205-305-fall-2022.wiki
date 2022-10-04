@@ -1,0 +1,32 @@
+CS205 tutorial on X forwarding. 
+
+X is the name of the window system in GNU/Linux. If X is properly
+configured, you can use "X Forwarding" which means running GUI apps on
+remote servers (called X clients), and see the graphical
+interface/window pop up on your local computer (called an X
+server). This is useful if there is some computer program or resource
+on a remote compute that you want to use.
+
+For example, the NAU supercomputer cluster, monsoon, provides
+thousands of CPU cores, and some nodes with GPUs, both of which can be
+used to speed up computations significantly. There is a tutorial about
+how to use X forwarding on monsoon:
+https://in.nau.edu/arc/x11-forwarding/
+
+Here are some other platform-specific tutorials:
+
+- Linux: just use "ssh -Y linux.ac.nau.edu"
+- Mac: First install http://xquartz.macosforge.org, then same as
+  linux. More details:
+  https://www.unixtutorial.org/get-x11-forwarding-in-macos-high-sierra/
+- Windows: it is more complicated, but it is possible! See my cygwin
+  tutorial, https://tdhock.github.io/blog/2019/cygwin-x-forwarding/ or
+  the official cygwin tutorial,
+  https://x.cygwin.com/docs/ug/using-remote-apps.html#using-remote-apps-ssh
+- Windows and Mac Tutorial from Iowa state:
+  https://researchit.las.iastate.edu/guides/pronto/interactive_computing/x_forwarding/
+
+For the homework, open emacs on a remote computer via X forwarding,
+then run the "hostname" command inside an emacs shell.  
+- Type M-x shell RET (hold down option/alt then type x, then let go of
+  option/alt, type shell, and hit return) to open a shell on...
