@@ -27,6 +27,17 @@ Here are some other platform-specific tutorials:
   https://researchit.las.iastate.edu/guides/pronto/interactive_computing/x_forwarding/
 
 For the homework, open emacs on a remote computer via X forwarding,
-then run the "hostname" command inside an emacs shell.  
+then run some commands inside an emacs shell.
+- DISPLAY=:0.0 ssh -Y linux.ac.nau.edu
+- emacs (should pop open a new window/frame, outside the terminal).
 - Type M-x shell RET (hold down option/alt then type x, then let go of
-  option/alt, type shell, and hit return) to open a shell on...
+  option/alt, type shell, and hit return) to open a shell in emacs
+  (which is actually running on the linux server).
+- Run the following commands in the terminal (inside emacs, on the
+  server), and take a screenshot of the emacs window which contains
+  the shell buffer with the prompt/commands/output.
+  - hostname
+  - dnsdomainname
+  - whoami
+  - date
+ 

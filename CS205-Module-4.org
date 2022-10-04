@@ -1,0 +1,17 @@
+** Work-arounds for rsync homework on windows
+
+Homework 4 requires you use rsync to copy files from the
+linux.ac.nau.edu server to your local computer. If you are running an
+Ubuntu VM on your local computer, that should be the easiest way to do
+the homework.
+
+Some windows users reported problems with all VM software, so for
+those people here is a work-around.
+- Download and install [[https://www.msys2.org/#installation][MSYS]].
+- Start -> MSYS2 MSYS -> More -> Run as administrator. (you should see
+  a shell with a prompt ending in a pound sign, #, which indicates you
+  have admin/root privileges in this shell)
+- pacman -S rsync openssh (installs rsync and openssh, programs
+  required for homework)
+- close admin window, open a new Start -> MSYS2 MSYS shell.
+- Run ssh/rsync commands for homework.
