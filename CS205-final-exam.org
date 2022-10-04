@@ -1,0 +1,5 @@
+** What to review?
+
+You should review everything we have studied, with a particular emphasis on
+- git branching and GitHub forks/pull requests.
+- shell/awk scripting, including how to compute total/average values in CSV data.
