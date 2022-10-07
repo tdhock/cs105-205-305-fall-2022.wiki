@@ -15,6 +15,9 @@ Another issue was when a pocket/phone calculator was used. Such calculators are 
 
 ## VirtualBox Questions
 
+### How much space should I set up for my VM?
+Please checkout the System Requirements set forth by the [Ubuntu Wiki](https://help.ubuntu.com/community/Installation/SystemRequirements)
+
 ### Not in a hypervisor partition (HVP = 0) (VERR_NEW_NOT_AVAILABLE) AMD-V is disabled in the BIOS (or by the host OS) (VERR_SVM_DISABLED)
 Check out this link for ensuring your BIOS are set correctly: [Setting BIOS in Microsoft](https://support.microsoft.com/en-us/windows/enable-virtualization-on-windows-11-pcs-c5578302-6e43-4b4b-a449-8ced115f58e1)
 
