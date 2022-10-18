@@ -11,20 +11,20 @@ For example, the NAU supercomputer cluster, monsoon, provides
 thousands of CPU cores, and some nodes with GPUs, both of which can be
 used to speed up computations significantly. There is a tutorial about
 how to use X forwarding on monsoon:
-https://in.nau.edu/arc/x11-forwarding/
+[[https://in.nau.edu/arc/x11-forwarding/]]
 
 Here are some other platform-specific tutorials:
 
 - Linux: just use "ssh -Y linux.ac.nau.edu"
 - Mac: First install http://xquartz.macosforge.org, then same as
   linux. More details:
-  https://www.unixtutorial.org/get-x11-forwarding-in-macos-high-sierra/
+  [[https://www.unixtutorial.org/get-x11-forwarding-in-macos-high-sierra/]]
 - Windows: it is more complicated, but it is possible! See my cygwin
-  tutorial, https://tdhock.github.io/blog/2019/cygwin-x-forwarding/ or
+  tutorial, [[https://tdhock.github.io/blog/2019/cygwin-x-forwarding/]] or
   the official cygwin tutorial,
-  https://x.cygwin.com/docs/ug/using-remote-apps.html#using-remote-apps-ssh
+  [[https://x.cygwin.com/docs/ug/using-remote-apps.html#using-remote-apps-ssh]]
 - Windows and Mac Tutorial from Iowa state:
-  https://researchit.las.iastate.edu/guides/pronto/interactive_computing/x_forwarding/
+  [[https://researchit.las.iastate.edu/guides/pronto/interactive_computing/x_forwarding/]]
 
 For the homework, open emacs on a remote computer via X forwarding,
 then run some commands inside an emacs shell.
