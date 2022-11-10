@@ -47,6 +47,10 @@ A student suggested using this VM software instead. You'll have to find your own
 
 ### Other alternatives
 
+If you are on mac, you can probably just use the built in Terminal (nothing to install).
+
+If you are on windows, try [WSL](https://learn.microsoft.com/en-us/windows/wsl/install).
+
 You could probably get the homework done using https://www.cygwin.com/ or https://www.msys2.org/ or https://www.mingw-w64.org/ or https://gitforwindows.org/
 
 If none of those work you can use https://www.putty.org/ to login to linux.ac.nau.edu and run commands there, as explained in module 4 assignment.
