@@ -4,7 +4,7 @@
 1. Ensure you are using the `ubuntu` hostname
 2. Ensure you are using the Public IP4 address. NOTE: If you stop and start your instance this address may change
 3. Make sure you have run `chmod 400 <path to your file>/ec2-new-key.pem` NOTE: Make sure you only change the permissions to the pem file, not the whole .ssh directory
-4. Make sure you have the correct ssh command/the path your ssh key is correct. `ssh -i <path to your file>/ec2-new-key.pem` ubuntu@<your public IP4 address`. NOTE: One way to check if you have the correct path is to run `ls <path to your file>`. If you do not see you pem file listed, your path is not correct.
+4. Make sure you have the correct ssh command/the path your ssh key is correct. `ssh -i <path to your file>/ec2-new-key.pem ubuntu@<your public IP4 address`. NOTE: One way to check if you have the correct path is to run `ls <path to your file>`. If you do not see you pem file listed, your path is not correct.
 5. If all else fails try recreating your instance and/or key file
 
 ## How do I copy the new `index.html` file to my instance
