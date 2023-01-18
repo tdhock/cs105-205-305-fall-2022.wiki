@@ -9,3 +9,12 @@ Welcome to the cs105-205-305-fall-2022 wiki!
 - [[Module 5]]
 - [[Module 6]]
 - [[Exam instructions]]
+
+Welcome message
+
+Dear students, welcome to the first week of CS105 Tools. If you have not yet, please log in to bblearn to read the syllabus and calendar of quiz/homework deadlines.
+- Quiz: there is at least one (sometimes two) due every week on Thursday at 6pm in bblearn. This week there are no quizzes due (postponed until next week due to weather) but next week there are four easy quizzes due Jan 26, so I suggest getting started on these right away.
+- Homework: there is usually one (somtimes two) due every week on Friday at 6pm in bblearn. This week there is no homework due, but I would encourage you to get started on Module 1 and 2 homework, which are both due next week (Jan 27)
+For both quizzes and homework note that official class policy is to not accept late work, so please make sure to submit before the due date.
+Please use slack https://join.slack.com/t/slack-zlv2823/shared_invite/zt-1ngecqfb6-zsifJURQkVhKhM59jxUqbQ to ask questions about quizzes/homework (so TAs and other students can help answer questions), and email me only if you need my opinion about some personal situation of yours that is definitely not relevant to others in class. Also please consult the class wiki https://github.com/tdhock/cs105-205-305-fall-2022/wiki/CS105 for answers to frequently asked questions.
+Finally this class can be done completely online, or you can optinonally come in person to the lecture (Tuesdays 11:10-12:25 in ENG 120) or office hours as often as you like (see syllabus for schedule) -- this is highly encouraged -- I can help you work through issues/errors you encounter in your homework assignments.  
