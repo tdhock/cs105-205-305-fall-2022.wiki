@@ -35,6 +35,10 @@ If you are stuck in the shell screen on UTM, try the steps outlined in the Troub
 Please try increasing the amount of processors, disk space, and memory you've allowed your VM to use. 
 You can check this info by opening settings->system
 
+### ubuntu on xorg runs firefox but will not run terminal
+
+Try a different window manager (click the gear icon on the login screen).
+
 ### If your problems with VirtualBox persist and you are on a Windows machine consider trying Windows Subsystem for Linux as an alternative
 
 [Windows 10 Guide](https://ubuntu.com/tutorials/install-ubuntu-on-wsl2-on-windows-10#1-overview)
