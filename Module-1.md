@@ -39,6 +39,11 @@ You can check this info by opening settings->system
 
 Try a different window manager (click the gear icon on the login screen).
 
+### ubuntu on xorg runs terminal but will not run firefox
+
+Try a different window manager (click the gear icon on the login screen).
+Or try installing a different web browser (chromium, opera, ...
+
 ### If your problems with VirtualBox persist and you are on a Windows machine consider trying Windows Subsystem for Linux as an alternative
 
 [Windows 10 Guide](https://ubuntu.com/tutorials/install-ubuntu-on-wsl2-on-windows-10#1-overview)
