@@ -38,6 +38,7 @@ You can check this info by opening settings->system
 ### ubuntu on xorg runs firefox but will not run terminal
 
 Try a different window manager: click the gear icon on the login screen, or do this https://vitux.com/some-common-ubuntu-display-managers-and-how-to-switch-between-them/
+or Try installing a different terminal https://linuxhint.com/best_terminal_aternatives_ubuntu/
 
 ### ubuntu on xorg runs terminal but will not run firefox
 
