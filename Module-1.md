@@ -32,7 +32,8 @@ You're correct that VirtualBox will not work on M1 Macs, this has been something
 If you are stuck in the shell screen on UTM, try the steps outlined in the Troubleshooting - Cannot boot into installer detailed in this link: [UTM Troubleshooting](https://mac.getutm.app/gallery/ubuntu-20-04)
 
 ### "end Kernel panic - not syncing: Attempted to kill the idle task! ]--" on Windows 11
-Please try increasing the amount of processors you've allowed your VM to use. You can check this info by opening settings->system->processor
+Please try increasing the amount of processors, disk space, and memory you've allowed your VM to use. 
+You can check this info by opening settings->system
 
 ### If your problems with VirtualBox persist and you are on a Windows machine consider trying Windows Subsystem for Linux as an alternative
 
