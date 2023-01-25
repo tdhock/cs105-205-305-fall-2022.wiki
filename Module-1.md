@@ -37,12 +37,12 @@ You can check this info by opening settings->system
 
 ### ubuntu on xorg runs firefox but will not run terminal
 
-Try a different window manager (click the gear icon on the login screen).
+Try a different window manager: click the gear icon on the login screen, or do this https://vitux.com/some-common-ubuntu-display-managers-and-how-to-switch-between-them/
 
 ### ubuntu on xorg runs terminal but will not run firefox
 
 Try a different window manager (click the gear icon on the login screen).
-Or try installing a different web browser (chromium, opera, ...
+Or try installing a different web browser (chromium, opera, ...)
 
 ### If your problems with VirtualBox persist and you are on a Windows machine consider trying Windows Subsystem for Linux as an alternative
 
