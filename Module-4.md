@@ -57,6 +57,10 @@ if it says something like root@linux.ac.nau.edu: access denied, then that means 
 If you can't make it to campus, you can access a Windows system remotely at https://apps.nau.edu/.  
 Just start up one of the "Full Desktop" environments at the bottom of that page.
 
+## Can't connect to linux server even though on campus
+
+You need to use NAU wifi (not NAU guest).
+
 ## Steps remote student Jeremy Yamada took to access the server
 
 Try following these instructions if you are fully remote, or can't login to a windows computer on campus for some other reason.
